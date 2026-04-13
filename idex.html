@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+<body class=" items-center items-center center; p-[50px]">
+   <div class="flex-col justify-items-center border-1 w-[500px] h-[700px]  ">
+  
+  <div class="flex items-center justify-center gap-2">
+    <p  class="flex flex-nowrap justify-center w-24 text-center focus:outline-none"> Mywallet <span class="mx-5" id="displayWallet" >0</span> Bath</p>
+</div>
+  
+   
+  <h1>สินค้า</h1>
+
+  <div class="flex flex-col items-center gap-2  justify-items-center border-1 rounded-sm w-[350px] h-[550px] bg-blue-100">
+    <div><img src="/src/istockphoto-486311656-612x612.jpg" alt=""></div>
+    <div class="flex flex-col items-center gap-2 ">
+      <p flex flex-nowrap justify-center>สินค้า : แผ่นเสียง</p>
+      <p  class="flex flex-nowrap justify-center w-24 text-center focus:outline-none">ราคา <span class="mx-5" id="displayPrice" >0</span>
+        บาท</p>
+    </div>
+    <div class="flex items-center gap-4 justify-center my-4">
+    <button id="minusBtn" class=" w-[35px] px-3 py-1 bg-red-200 rounded">-</button>
+    <p>จำนวน: <span id="qtyText">0</span> ชิ้น</p>
+    <button id="plusBtn" class="w-[35px] px-3 py-1 bg-green-200 rounded">+</button>
+    </div>
+    
+    <div class="flex flex-col  justify-items-center  items-center">
+    <button id="buyBtn" class="bg-sky-500/100 border-1 rounded-sm shadow-md m-8 w-[100px] h-[30px]">ซื้อสินค้า</button>
+    <div class="">
+    <p id="result"></p> 
+    </div>
+    </div> 
+  </div>
+    <p class="text-sm text-blue-600" id="discountText"></p>
+<h3 class="text-xl font-bold">ยอดรวมทั้งหมด: <span id="displayTotal">0</span> บาท</h3>
+  </div>
+
+  <script src="/Dom.js"></script>
+</body>
+</html>
